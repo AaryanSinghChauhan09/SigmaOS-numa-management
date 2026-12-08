@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let nodes = numa_management::topology();
     println!(

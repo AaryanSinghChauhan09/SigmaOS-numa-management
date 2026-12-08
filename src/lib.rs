@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-numa-management — NUMA topology inspection.
 //!
 //! Reads /sys/devices/system/node/node*/{cpulist,meminfo} to
