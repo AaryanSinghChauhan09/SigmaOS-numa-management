@@ -1,6 +1,6 @@
 ---
 name: sigmaos-numa-management-maintenance
-description: Maintain SigmaOS-numa-management (system): numa management component
+description: "Maintain SigmaOS-numa-management (system): numa management component"
 ---
 
 # SigmaOS-numa-management Maintenance & Parity Skill
