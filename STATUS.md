@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** numa management component
+- **Description:** NUMA topology inspection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-numa-management` · Version `0.1.0` · Kind `kernel_subsystem` · Category `Kernel`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
