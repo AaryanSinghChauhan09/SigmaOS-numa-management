@@ -7,7 +7,7 @@ description = "NUMA topology inspection"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-numa-management"]
 depends_on = []
 
 [maturity]
