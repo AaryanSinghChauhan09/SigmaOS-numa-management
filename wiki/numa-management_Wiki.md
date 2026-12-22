@@ -4,7 +4,7 @@ numa management component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-numa-management`
 - **Maturity:** Implemented
 - **Language:** rust
 
