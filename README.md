@@ -1,6 +1,6 @@
 # SigmaOS-numa-management
 
-- **Description:** numa management component
+- **Description:** NUMA topology inspection
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~224 non-empty LOC
 - **Tests:** `tests/` present
