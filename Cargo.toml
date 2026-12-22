@@ -3,7 +3,7 @@ name = "SigmaOS-numa-management"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS numa-management component - kernel_subsystem"
+description = "NUMA topology inspection"
 
 [lib]
 name = "numa_management"
