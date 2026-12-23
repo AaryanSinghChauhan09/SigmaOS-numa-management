@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-numa-management` code, tests, manifes
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-numa-management" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
